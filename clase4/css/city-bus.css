@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1E1815;
+    color: white;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+}
+a{
+    text-decoration: none;
+}
+
+header{
+    width: 1180px;
+    margin: auto;
+    height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+    header nav a{
+        color: white;
+        padding: 12px;
+    }
+
+main{
+    width: 1180px;
+    margin: auto;
+    height: 680px;
+}
+
+/*.sección servicios */
+    #servicios{
+        height: 316px;
+        background-color: hsla(0, 0%, 100%, 20%);
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+        #servicios article{
+            width: 372px;
+            height: 252px;
+            padding: 32px;
+            background-color: #241E18;
+            border-radius: 24px;
+            text-align: center;
+        }
+
+            #servicios article h2{
+                margin: 24px 0px 16px 0px;
+            }
