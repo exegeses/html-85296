@@ -1,0 +1,55 @@
+/*-----  tipografía  ------*/
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+/*-----  reseteo  ------*/
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 1200px;
+    margin: auto;
+    background-color: #060709;
+    color: #F1F2ED;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+}
+a{
+    text-decoration: none;
+}
+
+/*-----  header  ------*/
+header{
+    height: 104px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+    header nav a{
+        padding: 16px;
+        font-family: "Cinzel", serif;
+        color: #F1F2ED;
+    }
+    header nav a:hover{
+        color: #D9B98C;
+    }
+
+/*-----  main  ------*/
+main{
+    min-height: 680px;
+}
+/*-----  sección hero  ------*/
+#hero{
+    /* height: 680px; */
+    background-image: url(../img/bg-hero.jpg);
+}
+    #hero article{
+        width: 640px;
+        height: 680px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
