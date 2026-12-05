@@ -51,5 +51,13 @@ main{
         flex-direction: column;
         justify-content: center;
         align-items: center;
-
     }
+        #hero article h2{
+            margin: 32px;
+            font-family: "Cinzel", serif;
+            font-size: 20px;
+            font-weight: normal;
+        }
+        #hero article p{
+            width: 400px;
+        }
